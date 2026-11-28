@@ -2,12 +2,16 @@
 #EXTINF:-1 tvg-id="RCTI" tvg-name="RCTI" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png" group-title="TV Nasional", RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1795900838-bc589b7345a727ad7f6f8cefde009d18-0-906299906501c745f8c6b7537936e45d
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1795920360-fce956a45b47466820dfad6fe075ee8c-0-4875ad39d09ed568afc5da3df8b1b09e
 #EXTINF:-1 tvg-id="MNCTV" tvg-name="MNCTV" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png" group-title="TV Nasional", MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1795900839-87cfe4e1e1df2561de9a471fdba15fa6-0-779cde770ed04a8efc0fdfab8fb6a9ee
+https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1795920360-8f850269d6297649fe7b138bb9fc5a73-0-8a7d8d725c6d69d843327c2fd7ea2987
+#EXTINF:-1 tvg-id="GTV" tvg-name="GTV" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png" group-title="TV Nasional", GTV
+#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
+https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1795920361-87e84ec6a0528041a2ebf8dea7eaf254-0-618104846a2132c24d4e241a82e3db66
 #EXTINF:-1 tvg-id="iNews" tvg-name="iNews" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png" group-title="TV Nasional", iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1795900839-03952b79d1924a8db2ff215816a561f9-0-52b77e51b8129c573ae43d678cd176b9
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1795920361-5818e4fa8b93c169bac1a9d2d5e8dcff-0-c4dcf9c4ccdd202283ae294b89de4117
