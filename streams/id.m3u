@@ -1,9 +1,17 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="RCTI" tvg-name="RCTI" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png" group-title="TV Nasional", RCTI
+#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1797080975-821a6ec4b03278717e58fecf3e889316-0-a663ec000902b80b95c7ca8fc693fced
 #EXTINF:-1 tvg-id="MNCTV" tvg-name="MNCTV" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png" group-title="TV Nasional", MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1797052718-157528876ed6301591193fcf4c82428f-0-e6a5cc368bed6effcb24e8a2c14c9f22
+https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1797106175-c1c059e64a37b61bb62d81dcdf36b1ea-0-47592b28c1f97c542400f93b429ea256
+#EXTINF:-1 tvg-id="GTV" tvg-name="GTV" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png" group-title="TV Nasional", GTV
+#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
+https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1797080976-ae0989d8a001a5e528dadb6fdbfeca49-0-ab26bb79971339529736ff322c4418e2
 #EXTINF:-1 tvg-id="iNews" tvg-name="iNews" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png" group-title="TV Nasional", iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1797027518-4f016b5b9de6c56a16aa38c2b6a3a6f0-0-7850974bbfe847961611b612da541df2
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1797080976-8b8149c62e0ebe8de864adfd55a494ea-0-64307e161d34361593f5ff0077c81483
