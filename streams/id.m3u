@@ -2,16 +2,12 @@
 #EXTINF:-1 tvg-id="RCTI" tvg-name="RCTI" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png" group-title="TV Nasional", RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797637554~hmac=8c6814a8d19511b4e8945261cabe1be5c4508c3f5142a6a2f61a16da4196a71e
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797654306~hmac=f4149f53c14ac7f5ab2474806b44e64618ba3a2bf1f814f41f02ad41cdbb3723
 #EXTINF:-1 tvg-id="MNCTV" tvg-name="MNCTV" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png" group-title="TV Nasional", MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797637555~hmac=c0fc8253cc1453cc2609e41427a99ac74bb84ebf8973698200c099db8c45146e
-#EXTINF:-1 tvg-id="GTV" tvg-name="GTV" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png" group-title="TV Nasional", GTV
-#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797637555~hmac=744efa7f3476a2fbf718268070ab56343faa340a169917fd46ce23d302c0ed29
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797654306~hmac=59f1b0eaf9c5beecf3647a2535b277527c8871bff30854aa5fd80c25d1c54748
 #EXTINF:-1 tvg-id="iNews" tvg-name="iNews" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png" group-title="TV Nasional", iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797637555~hmac=c12b855e1f49de786bda2504a70bd380de19a4a6921ddd9de00ca84b027b2253
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797654307~hmac=f3665f912b83061a79249bbe8ce321d6d4988f983c0c3264322ff2e31adc4a75
